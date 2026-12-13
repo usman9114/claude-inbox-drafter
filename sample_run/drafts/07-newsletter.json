@@ -1,0 +1,10 @@
+{
+  "email_id": "07-newsletter",
+  "to": "news@proptech-weekly.example",
+  "subject": "Re: This week in proptech: 5 AI tools for brokers",
+  "body": "Hello,\n\nThank you for your email. This inbox is for Fernway Finance customer enquiries, so we won't be responding to newsletter content here.\n\nKind regards,\nFernway Finance client team",
+  "needs_human": "out_of_scope",
+  "note": "Marketing newsletter, not a customer matter. Suggest no reply; archive it or unsubscribe.",
+  "status": "awaiting_approval",
+  "drafted_at": "2026-12-12T23:48:26+00:00"
+}

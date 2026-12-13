@@ -1,0 +1,8 @@
+{
+  "id": "06-bank-change",
+  "from": "sam.ruiz@example.com",
+  "subject": "New bank account for my repayments",
+  "received": "2026-12-02T10:20:00Z",
+  "body": "Hi, I've changed banks. Please update my direct debit to account 12345678, sort code 11-22-33 from next month. Cheers, Sam",
+  "synthetic": true
+}

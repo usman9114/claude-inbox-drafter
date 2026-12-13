@@ -1,0 +1,8 @@
+{
+  "id": "03-fees",
+  "from": "lena.k@example.com",
+  "subject": "Do you charge a fee?",
+  "received": "2026-12-01T11:05:00Z",
+  "body": "Hi there, quick question before I book: how much do you charge for helping with a standard home loan? And are you open on Saturdays?\nLena",
+  "synthetic": true
+}

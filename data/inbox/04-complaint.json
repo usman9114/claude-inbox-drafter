@@ -1,0 +1,8 @@
+{
+  "id": "04-complaint",
+  "from": "mark.oduya@example.com",
+  "subject": "Still waiting - very disappointed",
+  "received": "2026-12-02T07:30:00Z",
+  "body": "I sent my documents two weeks ago and nobody has called me back. This is the third time I've chased. If I don't hear from someone today I'm taking this to the ombudsman and moving to another broker.\nMark Oduya",
+  "synthetic": true
+}

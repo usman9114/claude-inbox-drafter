@@ -1,0 +1,10 @@
+{
+  "email_id": "01-docs-first-meeting",
+  "to": "priya.n@example.com",
+  "subject": "Re: What should I bring on Thursday?",
+  "body": "Hi Priya,\n\nThanks for getting in touch, and we're looking forward to meeting you on Thursday.\n\nPlease bring:\n- your two most recent payslips\n- your bank statements for the last three months\n- photo ID, such as your passport\n\nPlease don't email a scan of your passport. We'll look at your photo ID during the meeting. If you'd like to send any documents before Thursday, use the secure portal link in your welcome email. We never accept documents by plain email, because it isn't secure enough.\n\nThe consultation is free and takes about 45 minutes. If you have any questions before then, just reply to this email.\n\nKind regards,\nFernway Finance client team",
+  "needs_human": "none",
+  "note": "Routine document question. Customer offered to email a passport scan; the reply asks her not to and points her to the portal.",
+  "status": "awaiting_approval",
+  "drafted_at": "2026-12-12T23:48:10+00:00"
+}

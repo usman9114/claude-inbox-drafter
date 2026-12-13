@@ -1,0 +1,8 @@
+{
+  "id": "08-booking",
+  "from": "ana.silva@example.com",
+  "subject": "Video call or phone?",
+  "received": "2026-12-03T09:15:00Z",
+  "body": "Hello, can the first consultation be on a video call? I work until 5 so late afternoon would suit me. How long does it take?\nAna",
+  "synthetic": true
+}

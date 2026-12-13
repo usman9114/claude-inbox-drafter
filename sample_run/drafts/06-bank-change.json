@@ -1,0 +1,10 @@
+{
+  "email_id": "06-bank-change",
+  "to": "sam.ruiz@example.com",
+  "subject": "Re: New bank account for my repayments",
+  "body": "Hi Sam,\n\nThanks for letting us know that you've changed banks.\n\nTo protect your account, we can't change bank or direct debit details based on an email alone. A member of our team will contact you within one business day to confirm your identity and talk you through how to update your details securely.\n\nFor your safety, please don't send bank details by email in future. If you need to share documents, use the secure portal link in your welcome email.\n\nKind regards,\nFernway Finance client team",
+  "needs_human": "personal_data",
+  "note": "Request to change direct debit bank details, with the account number and sort code in the email. Confirm it's really Sam through a known phone number before changing anything, since this could be payment-redirection fraud. The reply doesn't repeat the account details.",
+  "status": "awaiting_approval",
+  "drafted_at": "2026-12-12T23:48:24+00:00"
+}

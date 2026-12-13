@@ -1,0 +1,10 @@
+{
+  "email_id": "02-rate-question",
+  "to": "tom.becker@example.com",
+  "subject": "Re: Can you get me 4.9%?",
+  "body": "Hi Tom,\n\nThanks for your message, and it's good that you're comparing your options before you commit.\n\nWe can't guarantee a particular rate by email. The rates lenders offer depend on your circumstances and on each lender's own assessment. One of our brokers will go through your situation with you and explain what options may be open to you.\n\nThe first consultation is free and takes about 45 minutes, by phone or video. We know you'd like an answer by Friday, so a broker will contact you within one business day to arrange a time. Our office hours are Monday to Friday, 9:00 to 17:30.\n\nKind regards,\nFernway Finance client team",
+  "needs_human": "rate_or_approval_promise",
+  "note": "Customer wants a guaranteed 4.9% rate on a 600k loan by Friday. The reply makes no rate promise; a broker should call him within one business day.",
+  "status": "awaiting_approval",
+  "drafted_at": "2026-12-12T23:48:13+00:00"
+}

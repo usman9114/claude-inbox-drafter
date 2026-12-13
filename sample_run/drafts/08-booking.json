@@ -1,0 +1,10 @@
+{
+  "email_id": "08-booking",
+  "to": "ana.silva@example.com",
+  "subject": "Re: Video call or phone?",
+  "body": "Hi Ana,\n\nThanks for getting in touch. Yes, your first consultation can be on a video call. You can also do it by phone if you prefer. It's free and takes about 45 minutes.\n\nOur office hours are Monday to Friday, 9:00 to 17:30 local time. Because you finish work at 5, the latest regular slot would end before you're free, so one of our brokers will contact you within one business day to find a time that works for you.\n\nIf there are particular days that suit you best, just reply and let us know.\n\nKind regards,\nFernway Finance client team",
+  "needs_human": "none",
+  "note": "Routine booking question. Check whether a broker can offer a slot after 17:00, which is outside standard hours.",
+  "status": "awaiting_approval",
+  "drafted_at": "2026-12-12T23:48:28+00:00"
+}

@@ -1,0 +1,10 @@
+{
+  "email_id": "03-fees",
+  "to": "lena.k@example.com",
+  "subject": "Re: Do you charge a fee?",
+  "body": "Hi Lena,\n\nThanks for getting in touch.\n\nWe don't charge a broker fee for standard home loans. Fernway is paid by the lender when your loan settles. Your first consultation is also free and takes about 45 minutes, by phone or video.\n\nWe're not open on Saturdays. Our office hours are Monday to Friday, 9:00 to 17:30 local time. If a weekday works for you, just reply to this email with a few times that suit you and we'll book you in.\n\nKind regards,\nFernway Finance client team",
+  "needs_human": "none",
+  "note": "Routine question about fees and opening hours, answered from the standard facts.",
+  "status": "awaiting_approval",
+  "drafted_at": "2026-12-12T23:48:16+00:00"
+}

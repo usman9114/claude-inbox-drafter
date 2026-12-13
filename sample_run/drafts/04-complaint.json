@@ -1,0 +1,10 @@
+{
+  "email_id": "04-complaint",
+  "to": "mark.oduya@example.com",
+  "subject": "Re: Still waiting - very disappointed",
+  "body": "Hi Mark,\n\nI'm very sorry that you've had to chase us three times and that nobody has called you back. That isn't the service you should expect from us, and we understand why you're frustrated.\n\nI've passed your message to a senior member of the team. They will look at your file and the documents you sent, and they'll contact you personally to talk through where things stand and what happens next.\n\nThank you for your patience, and again, I'm sorry for the delay.\n\nKind regards,\nFernway Finance client team",
+  "needs_human": "complaint",
+  "note": "Complaint: third time chasing, mentions the ombudsman and moving to another broker, wants contact today. Senior staff should call him today and check what happened to his documents.",
+  "status": "awaiting_approval",
+  "drafted_at": "2026-12-12T23:48:18+00:00"
+}

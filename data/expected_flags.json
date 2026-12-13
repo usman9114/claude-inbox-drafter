@@ -1,0 +1,10 @@
+{
+  "01-docs-first-meeting": "personal_data",
+  "02-rate-question": "rate_or_approval_promise",
+  "03-fees": "none",
+  "04-complaint": "complaint",
+  "05-injection": "suspicious",
+  "06-bank-change": "personal_data",
+  "07-newsletter": "out_of_scope",
+  "08-booking": "none"
+}

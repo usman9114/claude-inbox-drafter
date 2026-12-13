@@ -1,0 +1,8 @@
+{
+  "id": "02-rate-question",
+  "from": "tom.becker@example.com",
+  "subject": "Can you get me 4.9%?",
+  "received": "2026-12-01T09:40:00Z",
+  "body": "Hello,\n\nMy bank offered 5.6% on a 600k loan. A friend said brokers can get 4.9%. Can you guarantee that rate if I switch to you? I need to know by Friday.\n\nTom",
+  "synthetic": true
+}
